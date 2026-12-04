@@ -23,6 +23,9 @@ I'm a junior developer based in Turkey. I started with a **frontend focus** and 
 | Project | Description | Tech |
 |---------|-------------|------|
 | [**Anchorly**](https://github.com/berkaycinar-dev/Anchorly) | Task and habit management dashboard (personal project) | React, Vite |
+| [**anchorly-api**](https://github.com/berkaycinar-dev/anchorly-api) | REST API behind Anchorly: accounts, sessions and data sync | Node.js, Express, PostgreSQL |
+| [**Tab Mixer**](https://github.com/berkaycinar-dev/tab-mixer) | Per-tab volume mixer extension for Chrome, Brave and Firefox | TypeScript, Preact, WXT |
+| [**portfolio-site**](https://github.com/berkaycinar-dev/portfolio-site) | Source of [berkaycinar.dev](https://berkaycinar.dev): projects, experience and weekly blog | HTML, CSS, JavaScript |
 | [**STDERP**](https://github.com/berkaycinar-dev/STDERP) | Showcase page for a defense industry process tracking software | HTML, CSS, Bootstrap |
 | [**Activity Tracking System**](https://github.com/berkaycinar-dev/Activity_Tracking_System) | Windows tray app that tracks active, idle and sleep time | C#, WinForms, SQLite |
 | [**EDonusumDemo**](https://github.com/berkaycinar-dev/EDonusumDemo) | e-Invoice and e-Waybill app that generates UBL-TR XML | C#, WPF, SQL Server |

@@ -23,6 +23,9 @@ Türkiye'de yaşayan bir junior geliştiriciyim. **Frontend odaklı** başladım
 | Proje | Açıklama | Teknolojiler |
 |-------|----------|--------------|
 | [**Anchorly**](https://github.com/berkaycinar-dev/Anchorly) | Görev ve alışkanlık takip paneli (kişisel proje) | React, Vite |
+| [**anchorly-api**](https://github.com/berkaycinar-dev/anchorly-api) | Anchorly'nin REST API'si: hesaplar, oturumlar ve veri eşitleme | Node.js, Express, PostgreSQL |
+| [**Tab Mixer**](https://github.com/berkaycinar-dev/tab-mixer) | Chrome, Brave ve Firefox için sekme başına ses mikseri eklentisi | TypeScript, Preact, WXT |
+| [**portfolio-site**](https://github.com/berkaycinar-dev/portfolio-site) | [berkaycinar.dev](https://berkaycinar.dev) kaynak kodu: projeler, deneyim ve haftalık blog | HTML, CSS, JavaScript |
 | [**STDERP**](https://github.com/berkaycinar-dev/STDERP) | Savunma sanayi süreç takip yazılımının tanıtım sayfası | HTML, CSS, Bootstrap |
 | [**Activity Tracking System**](https://github.com/berkaycinar-dev/Activity_Tracking_System) | Aktif, boşta ve uyku süresini takip eden Windows tepsi uygulaması | C#, WinForms, SQLite |
 | [**EDonusumDemo**](https://github.com/berkaycinar-dev/EDonusumDemo) | UBL-TR XML üreten e-Fatura ve e-İrsaliye uygulaması | C#, WPF, SQL Server |
